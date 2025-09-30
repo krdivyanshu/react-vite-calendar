@@ -1,0 +1,51 @@
+.calendar {
+    width: 320px;
+    margin: 20px auto;
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .header button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    text-align: center;
+  }
+  
+  .day-name {
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .day {
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .day:hover {
+    background: #eee;
+  }
+  
+  .today {
+    background: #4f46e5;
+    color: white;
+    font-weight: bold;
+  }
+  
